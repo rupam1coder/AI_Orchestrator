@@ -1,0 +1,6 @@
+=== Agency Budget Agent Run Log ===
+Timestamp: 2026-12-12T22:56:00Z
+Dataset: marketing_requests.csv (500 rows)
+Pipeline: pipeline.py (AgencyBudgetAgent)
+Evaluator: evaluate.py (500/500 PASS, exact 8-column schema)
+Artifacts generated: code.zip, output.csv, evaluation/evaluation.md, evaluation/usage_report.md
